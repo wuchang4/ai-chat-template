@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --foreground: #1f2937;
+  --background: #f9fafb;
+}
+
+.dark {
+  --foreground: #e5e7eb;
+  --background: #111827;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+/* Markdown Styles */
+.prose pre {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  overflow-x: auto;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.dark .prose pre {
+  background: #0f172a !important;
+}
+
+.prose code {
+  background: rgba(0,0,0,0.06);
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.dark .prose code {
+  background: rgba(255,255,255,0.08);
+}
+
+.prose pre code {
+  background: none;
+  padding: 0;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.prose th, .prose td {
+  border: 1px solid #d1d5db;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.dark .prose th, .dark .prose td {
+  border-color: #4b5563;
+}
+
+.prose blockquote {
+  border-left: 3px solid #3b82f6;
+  padding-left: 1rem;
+  color: #6b7280;
+}
+
+.dark .prose blockquote {
+  color: #9ca3af;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563;
+}
+
+/* Auto-resize textarea fix */
+textarea {
+  field-sizing: content;
+}
